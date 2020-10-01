@@ -18,9 +18,9 @@ Then follow these steps to merge:
 
 Menghapus directory atau file melalui git bash
 
-`git rm -r --cached node_modules`
+`git rm -r --cached myFolder`
 
-`git commit -m 'Remove the now ignored directory node_modules' `
+`git commit -m 'Remove the now ignored directory myFolder' `
 
 `git push origin master`
 

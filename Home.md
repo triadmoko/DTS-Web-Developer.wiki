@@ -24,7 +24,7 @@ Then follow these steps to merge:
 ***
 
 
-Menghapus directory atau file melalui git bash
+**Menghapus directory atau file melalui git bash**
 
 `git rm -r --cached myFolder`
 

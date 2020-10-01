@@ -16,6 +16,14 @@ Then follow these steps to merge:
 
 `git add .`
 
+Menghapus directory atau file melalui git bash
+
+`git rm -r --cached node_modules`
+
+`git commit -m 'Remove the now ignored directory node_modules' `
+
+`git push origin master`
+
 `git commit -m 'your commit message'`
 
 `git push origin master`

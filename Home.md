@@ -16,6 +16,14 @@ Then follow these steps to merge:
 
 `git add .`
 
+`git commit -m 'pesan commit' `
+
+`git push origin master`
+
+
+
+
+
 Menghapus directory atau file melalui git bash
 
 `git rm -r --cached myFolder`

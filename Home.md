@@ -23,7 +23,3 @@ Menghapus directory atau file melalui git bash
 `git commit -m 'Remove the now ignored directory myFolder' `
 
 `git push origin master`
-
-`git commit -m 'your commit message'`
-
-`git push origin master`

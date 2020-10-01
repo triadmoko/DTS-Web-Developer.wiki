@@ -20,8 +20,8 @@ Then follow these steps to merge:
 
 `git push origin master`
 
-==============================================
 
+***
 
 
 Menghapus directory atau file melalui git bash

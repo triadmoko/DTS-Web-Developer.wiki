@@ -1,6 +1,7 @@
 Welcome to the DTS-Web-Developer wiki!
 
-push data repo dari local ke github
+push data repo dari local ke github.
+
 **perbedaan git pull dengan git fetch**
 
 * Perintah git pull akan mengambil commit terbaru lalu otomatis menggabungkan (merge) dengan branch yang aktif.
